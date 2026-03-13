@@ -1,0 +1,22 @@
+[
+    {
+        "role": "user",
+        "content": "Как настроить авторизацию в FastAPI?",
+        "timestamp": "2024-01-01T10:00:00"
+    },
+    {
+        "role": "assistant",
+        "content": "Используй FastAPI Users библиотеку. Установи: pip install fastapi-users[sqlalchemy]",
+        "timestamp": "2024-01-01T10:01:00"
+    },
+    {
+        "role": "user",
+        "content": "А как быть с правами доступа?",
+        "timestamp": "2024-01-01T10:02:00"
+    },
+    {
+        "role": "assistant", 
+        "content": "Можно использовать Role-Based Access Control через зависимости FastAPI. Создай функцию get_current_user и проверяй роль.",
+        "timestamp": "2024-01-01T10:03:00"
+    }
+]
